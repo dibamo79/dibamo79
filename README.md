@@ -21,13 +21,17 @@
 Lo que estoy estudiando y construyendo, semana a semana:
 
 - **Semana 1:** regresión logística desde cero con NumPy ([código](https://github.com/dibamo79/ai-engineer/tree/main/semana-1))
-- _Agrega aquí cada semana nueva_
+- _Siguiendo un plan de estudio semanal; cada semana se agrega aquí_
 
-## 🎓 Certificaciones AI
+## 🎓 Certificaciones AI · plan 2027
 
-| Certificación | Emisor | Fecha | Credencial |
-| --- | --- | --- | --- |
-| _Ej.: Building with the Claude API_ | _Anthropic Academy_ | _AAAA-MM_ | _[ver](https://)_ |
+| Certificación | Emisor | Estado |
+| --- | --- | --- |
+| [Building with the Claude API](https://anthropic.skilljar.com/claude-with-the-anthropic-api) | Anthropic Academy | 📅 Planeada |
+| [AI Agents Course](https://huggingface.co/learn/agents-course) | Hugging Face | 📅 Planeada |
+| [Scale Agents Across the Enterprise](https://www.skills.google/paths/3980) (insignia Gemini Enterprise) | Google Cloud | 📅 Planeada |
+
+_Cada certificación obtenida se enlaza aquí con su credencial._
 
 ## 🛠️ Stack
 
